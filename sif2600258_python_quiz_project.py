@@ -30,12 +30,17 @@ def main():
     print()
     if question("3. What is the main component used in the second generation to make the computer? ", "Transistors"):
         score += 1
+    print()
+    if question("4. What is unit used to measure the speed of the computer", "Hertz"):
+        score += 1
 
     print("\n---Quiz Results---")
     print("Name:", name)
-    print("The final score is:", score, "/3")
+    print("The final score is:", score, "/4")
 
-    if score == 3:
+    if score == 4:
+        print("Excellent!)
+    else score == 3:
         print("Excellent!")
     elif score == 2:
         print("Good job!")
